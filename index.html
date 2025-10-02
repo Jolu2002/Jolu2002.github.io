@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zynox MaintSys - Bitácora Digital de Mantenimiento</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="ChatGPTImage1oct2025,19_10_56.png" alt="Zynox MaintSys" height="40" class="me-2">
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#caracteristicas">Características</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#precios">Precios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#faq">FAQ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn btn-outline-primary ms-2" id="langToggle">EN</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section py-5">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-4" data-es="La forma más fácil y económica de llevar el control de mantenimiento de tus equipos de cómputo." data-en="The easiest and most affordable way to manage your computer equipment maintenance.">
+                        La forma más fácil y económica de llevar el control de mantenimiento de tus equipos de cómputo.
+                    </h1>
+                    <p class="lead mb-4" data-es="Automatiza recordatorios, centraliza tu historial, genera reportes en segundos y evita pérdidas por fallas imprevistas." data-en="Automate reminders, centralize your history, generate reports in seconds and avoid losses from unexpected failures.">
+                        Automatiza recordatorios, centraliza tu historial, genera reportes en segundos y evita pérdidas por fallas imprevistas.
+                    </p>
+                    <div class="d-flex flex-column flex-sm-row gap-3">
+                        <button class="btn btn-primary btn-lg px-4" data-es="Prueba la Demo Gratis" data-en="Try Free Demo">
+                            Prueba la Demo Gratis
+                        </button>
+                        <button class="btn btn-outline-secondary btn-lg px-4" data-es="Descubre cómo funciona" data-en="Discover how it works">
+                            Descubre cómo funciona
+                        </button>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="text-center">
+                        <img src="dashboard_mockup.png" alt="Dashboard Mockup" class="img-fluid rounded shadow-lg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem-Agitation-Solution Section -->
+    <section class="pas-section py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="h1 fw-bold mb-4" data-es="¿Sigues usando Excel o notas sueltas para controlar tus equipos?" data-en="Are you still using Excel or loose notes to control your equipment?">
+                        ¿Sigues usando Excel o notas sueltas para controlar tus equipos?
+                    </h2>
+                    
+                    <div class="row g-4 mb-5">
+                        <div class="col-md-4">
+                            <div class="problem-card p-4 h-100">
+                                <i class="fas fa-calendar-times fa-3x text-danger mb-3"></i>
+                                <h5 data-es="Mantenimientos olvidados" data-en="Forgotten maintenance">Mantenimientos olvidados</h5>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="problem-card p-4 h-100">
+                                <i class="fas fa-file-excel fa-3x text-danger mb-3"></i>
+                                <h5 data-es="Historial perdido" data-en="Lost history">Historial perdido</h5>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="problem-card p-4 h-100">
+                                <i class="fas fa-search fa-3x text-danger mb-3"></i>
+                                <h5 data-es="Auditorías caóticas" data-en="Chaotic audits">Auditorías caóticas</h5>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <p class="lead text-muted mb-5" data-es="Cada fallo cuesta horas de productividad, estrés en auditorías y gastos innecesarios en reparaciones correctivas." data-en="Every failure costs hours of productivity, audit stress and unnecessary expenses on corrective repairs.">
+                        Cada fallo cuesta horas de productividad, estrés en auditorías y gastos innecesarios en reparaciones correctivas.
+                    </p>
+                    
+                    <div class="solution-box p-5 bg-white rounded shadow">
+                        <h3 class="fw-bold mb-3" data-es="Con nuestra Bitácora Digital SaaS, centralizas todo en un solo lugar:" data-en="With our Digital SaaS Logbook, you centralize everything in one place:">
+                            Con nuestra Bitácora Digital SaaS, centralizas todo en un solo lugar:
+                        </h3>
+                        <p class="mb-4" data-es="recordatorios automáticos, reportes inteligentes y control total de tus equipos." data-en="automatic reminders, intelligent reports and total control of your equipment.">
+                            recordatorios automáticos, reportes inteligentes y control total de tus equipos.
+                        </p>
+                        <button class="btn btn-outline-primary" data-es="Descubre cómo funciona" data-en="Discover how it works">
+                            Descubre cómo funciona
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="caracteristicas" class="features-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5">
+                    <h2 class="h1 fw-bold mb-4" data-es="Características que transforman tu gestión" data-en="Features that transform your management">
+                        Características que transforman tu gestión
+                    </h2>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="feature-card p-4 h-100">
+                        <div class="d-flex align-items-start">
+                            <img src="icon_automation.png" alt="Automatización" class="feature-icon me-3">
+                            <div>
+                                <h4 class="fw-bold mb-3" data-es="Automatización de Procesos" data-en="Process Automation">Automatización de Procesos</h4>
+                                <p data-es="No más olvidos, los mantenimientos llegan a tiempo." data-en="No more forgetting, maintenance arrives on time.">
+                                    No más olvidos, los mantenimientos llegan a tiempo.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="feature-card p-4 h-100">
+                        <div class="d-flex align-items-start">
+                            <img src="icon_collaboration.png" alt="Colaboración" class="feature-icon me-3">
+                            <div>
+                                <h4 class="fw-bold mb-3" data-es="Accesibilidad y Colaboración" data-en="Accessibility and Collaboration">Accesibilidad y Colaboración</h4>
+                                <p data-es="Equipo de TI y usuarios en la misma plataforma, desde cualquier dispositivo." data-en="IT team and users on the same platform, from any device.">
+                                    Equipo de TI y usuarios en la misma plataforma, desde cualquier dispositivo.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="feature-card p-4 h-100">
+                        <div class="d-flex align-items-start">
+                            <img src="icon_reports.png" alt="Informes" class="feature-icon me-3">
+                            <div>
+                                <h4 class="fw-bold mb-3" data-es="Informes y Análisis" data-en="Reports and Analysis">Informes y Análisis</h4>
+                                <p data-es="Decisiones basadas en datos reales, no en suposiciones." data-en="Decisions based on real data, not assumptions.">
+                                    Decisiones basadas en datos reales, no en suposiciones.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="feature-card p-4 h-100">
+                        <div class="d-flex align-items-start">
+                            <img src="icon_integration.png" alt="Integración" class="feature-icon me-3">
+                            <div>
+                                <h4 class="fw-bold mb-3" data-es="Integración y Actualización de Datos" data-en="Data Integration and Updates">Integración y Actualización de Datos</h4>
+                                <p data-es="Conexión fluida con tu inventario y sistemas actuales." data-en="Seamless connection with your current inventory and systems.">
+                                    Conexión fluida con tu inventario y sistemas actuales.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Segments Section -->
+    <section class="segments-section py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5">
+                    <h2 class="h1 fw-bold mb-4" data-es="Beneficios por tipo de cliente" data-en="Benefits by customer type">
+                        Beneficios por tipo de cliente
+                    </h2>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="segment-card p-4 text-center h-100">
+                        <i class="fas fa-building fa-3x text-primary mb-3"></i>
+                        <h5 class="fw-bold mb-3" data-es="PYMEs" data-en="SMEs">PYMEs</h5>
+                        <p data-es="Control profesional sin altos costos." data-en="Professional control without high costs.">
+                            Control profesional sin altos costos.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="segment-card p-4 text-center h-100">
+                        <i class="fas fa-city fa-3x text-primary mb-3"></i>
+                        <h5 class="fw-bold mb-3" data-es="Corporativos" data-en="Corporates">Corporativos</h5>
+                        <p data-es="Escalabilidad para cientos de equipos." data-en="Scalability for hundreds of equipment.">
+                            Escalabilidad para cientos de equipos.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="segment-card p-4 text-center h-100">
+                        <i class="fas fa-landmark fa-3x text-primary mb-3"></i>
+                        <h5 class="fw-bold mb-3" data-es="Instituciones Públicas" data-en="Public Institutions">Instituciones Públicas</h5>
+                        <p data-es="Transparencia y facilidad en auditorías." data-en="Transparency and ease in audits.">
+                            Transparencia y facilidad en auditorías.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="segment-card p-4 text-center h-100">
+                        <i class="fas fa-graduation-cap fa-3x text-primary mb-3"></i>
+                        <h5 class="fw-bold mb-3" data-es="Universidades" data-en="Universities">Universidades</h5>
+                        <p data-es="Seguimiento simple de laboratorios y aulas." data-en="Simple tracking of labs and classrooms.">
+                            Seguimiento simple de laboratorios y aulas.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="segment-card p-4 text-center h-100">
+                        <i class="fas fa-user fa-3x text-primary mb-3"></i>
+                        <h5 class="fw-bold mb-3" data-es="Usuarios Independientes" data-en="Independent Users">Usuarios Independientes</h5>
+                        <p data-es="Mantén tu PC en forma con recordatorios claros." data-en="Keep your PC in shape with clear reminders.">
+                            Mantén tu PC en forma con recordatorios claros.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="segment-card p-4 text-center h-100 d-flex align-items-center justify-content-center">
+                        <img src="seal_best_practices.png" alt="Certificado" class="img-fluid" style="max-height: 120px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guarantee Section -->
+    <section class="guarantee-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="h1 fw-bold mb-4" data-es="Fácil, rápido y sin riesgos" data-en="Easy, fast and risk-free">
+                        Fácil, rápido y sin riesgos
+                    </h2>
+                    
+                    <div class="guarantee-box p-5 bg-primary text-white rounded mb-5">
+                        <h3 class="fw-bold mb-3" data-es="Garantía de 30 días" data-en="30-day guarantee">Garantía de 30 días</h3>
+                        <p class="lead" data-es="Si en 30 días no mejora tu control de mantenimiento, te devolvemos tu inversión." data-en="If in 30 days it doesn't improve your maintenance control, we'll refund your investment.">
+                            Si en 30 días no mejora tu control de mantenimiento, te devolvemos tu inversión.
+                        </p>
+                    </div>
+                    
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="objection-card p-4">
+                                <h5 class="fw-bold text-danger mb-3" data-es="¿Muy caro?" data-en="Too expensive?">¿Muy caro?</h5>
+                                <p data-es="Desde menos de 1 café diario por equipo." data-en="From less than 1 daily coffee per equipment.">
+                                    Desde menos de 1 café diario por equipo.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="objection-card p-4">
+                                <h5 class="fw-bold text-danger mb-3" data-es="¿Muy complicado?" data-en="Too complicated?">¿Muy complicado?</h5>
+                                <p data-es="Onboarding en 15 min y soporte incluido." data-en="15-minute onboarding and support included.">
+                                    Onboarding en 15 min y soporte incluido.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Magnet Section -->
+    <section class="lead-magnet-section py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="h1 fw-bold mb-4" data-es="Descarga gratis la Checklist de Mantenimiento TI que usan los expertos" data-en="Download the free IT Maintenance Checklist used by experts">
+                        Descarga gratis la Checklist de Mantenimiento TI que usan los expertos
+                    </h2>
+                    
+                    <form class="row g-3 justify-content-center mt-4">
+                        <div class="col-md-4">
+                            <input type="text" class="form-control form-control-lg" placeholder="Tu nombre" data-placeholder-es="Tu nombre" data-placeholder-en="Your name">
+                        </div>
+                        <div class="col-md-4">
+                            <input type="email" class="form-control form-control-lg" placeholder="Tu email" data-placeholder-es="Tu email" data-placeholder-en="Your email">
+                        </div>
+                        <div class="col-md-4">
+                            <button type="submit" class="btn btn-primary btn-lg w-100" data-es="Descargar Gratis" data-en="Download Free">
+                                Descargar Gratis
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="precios" class="pricing-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5">
+                    <h2 class="h1 fw-bold mb-4" data-es="Planes claros y transparentes" data-en="Clear and transparent plans">
+                        Planes claros y transparentes
+                    </h2>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="pricing-card p-4 text-center h-100">
+                        <h4 class="fw-bold mb-3" data-es="Por Usuario" data-en="Per User">Por Usuario</h4>
+                        <div class="price mb-3">
+                            <span class="h2 fw-bold">$9.99</span>
+                            <span class="text-muted" data-es="/mes" data-en="/month">/mes</span>
+                        </div>
+                        <p class="text-muted mb-4" data-es="Ideal para equipos pequeños" data-en="Ideal for small teams">
+                            Ideal para equipos pequeños
+                        </p>
+                        <ul class="list-unstyled mb-4">
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i><span data-es="Hasta 10 equipos" data-en="Up to 10 equipment">Hasta 10 equipos</span></li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i><span data-es="Recordatorios automáticos" data-en="Automatic reminders">Recordatorios automáticos</span></li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i><span data-es="Reportes básicos" data-en="Basic reports">Reportes básicos</span></li>
+                        </ul>
+                        <button class="btn btn-outline-primary w-100" data-es="Inicia tu demo gratis" data-en="Start your free demo">
+                            Inicia tu demo gratis
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="pricing-card p-4 text-center h-100 featured">
+                        <div class="badge bg-primary mb-3" data-es="Más Popular" data-en="Most Popular">Más Popular</div>
+                        <h4 class="fw-bold mb-3" data-es="Por Equipo" data-en="Per Equipment">Por Equipo</h4>
+                        <div class="price mb-3">
+                            <span class="h2 fw-bold">$2.99</span>
+                            <span class="text-muted" data-es="/equipo/mes" data-en="/equipment/month">/equipo/mes</span>
+                        </div>
+                        <p class="text-muted mb-4" data-es="Perfecto para universidades y corporativos" data-en="Perfect for universities and corporates">
+                            Perfecto para universidades y corporativos
+                        </p>
+                        <ul class="list-unstyled mb-4">
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i><span data-es="Equipos ilimitados" data-en="Unlimited equipment">Equipos ilimitados</span></li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i><span data-es="Usuarios ilimitados" data-en="Unlimited users">Usuarios ilimitados</span></li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i><span data-es="Reportes avanzados" data-en="Advanced reports">Reportes avanzados</span></li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i><span data-es="Integraciones API" data-en="API integrations">Integraciones API</span></li>
+                        </ul>
+                        <button class="btn btn-primary w-100" data-es="Inicia tu demo gratis" data-en="Start your free demo">
+                            Inicia tu demo gratis
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="pricing-card p-4 text-center h-100">
+                        <h4 class="fw-bold mb-3" data-es="Tarifa Fija" data-en="Fixed Rate">Tarifa Fija</h4>
+                        <div class="price mb-3">
+                            <span class="h2 fw-bold">$199</span>
+                            <span class="text-muted" data-es="/mes" data-en="/month">/mes</span>
+                        </div>
+                        <p class="text-muted mb-4" data-es="Máxima previsibilidad en costos" data-en="Maximum cost predictability">
+                            Máxima previsibilidad en costos
+                        </p>
+                        <ul class="list-unstyled mb-4">
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i><span data-es="Todo ilimitado" data-en="Everything unlimited">Todo ilimitado</span></li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i><span data-es="Soporte prioritario" data-en="Priority support">Soporte prioritario</span></li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i><span data-es="Personalización" data-en="Customization">Personalización</span></li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i><span data-es="Onboarding dedicado" data-en="Dedicated onboarding">Onboarding dedicado</span></li>
+                        </ul>
+                        <button class="btn btn-outline-primary w-100" data-es="Inicia tu demo gratis" data-en="Start your free demo">
+                            Inicia tu demo gratis
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="h1 fw-bold text-center mb-5" data-es="Preguntas Frecuentes" data-en="Frequently Asked Questions">
+                        Preguntas Frecuentes
+                    </h2>
+                    
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    <span data-es="¿Qué diferencia hay con Excel?" data-en="What's the difference with Excel?">¿Qué diferencia hay con Excel?</span>
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    <span data-es="Nuestra plataforma ofrece automatización de recordatorios, colaboración en tiempo real, reportes inteligentes y acceso desde cualquier dispositivo. Excel requiere gestión manual y no tiene estas capacidades integradas." data-en="Our platform offers reminder automation, real-time collaboration, intelligent reports and access from any device. Excel requires manual management and doesn't have these integrated capabilities.">
+                                        Nuestra plataforma ofrece automatización de recordatorios, colaboración en tiempo real, reportes inteligentes y acceso desde cualquier dispositivo. Excel requiere gestión manual y no tiene estas capacidades integradas.
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    <span data-es="¿Puedo cancelar en cualquier momento?" data-en="Can I cancel at any time?">¿Puedo cancelar en cualquier momento?</span>
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    <span data-es="Sí, puedes cancelar tu suscripción en cualquier momento sin penalizaciones. Tu acceso continuará hasta el final del período facturado." data-en="Yes, you can cancel your subscription at any time without penalties. Your access will continue until the end of the billing period.">
+                                        Sí, puedes cancelar tu suscripción en cualquier momento sin penalizaciones. Tu acceso continuará hasta el final del período facturado.
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    <span data-es="¿Qué tan seguro está mi historial?" data-en="How secure is my history?">¿Qué tan seguro está mi historial?</span>
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    <span data-es="Utilizamos encriptación de grado empresarial, respaldos automáticos diarios y cumplimos con estándares internacionales de seguridad. Tus datos están protegidos con la máxima seguridad." data-en="We use enterprise-grade encryption, automatic daily backups and comply with international security standards. Your data is protected with maximum security.">
+                                        Utilizamos encriptación de grado empresarial, respaldos automáticos diarios y cumplimos con estándares internacionales de seguridad. Tus datos están protegidos con la máxima seguridad.
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    <span data-es="¿Cómo funciona el plan de pago?" data-en="How does the payment plan work?">¿Cómo funciona el plan de pago?</span>
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    <span data-es="Ofrecemos facturación mensual o anual. Puedes cambiar de plan en cualquier momento y solo pagas por lo que usas. Aceptamos tarjetas de crédito y transferencias bancarias." data-en="We offer monthly or annual billing. You can change plans at any time and only pay for what you use. We accept credit cards and bank transfers.">
+                                        Ofrecemos facturación mensual o anual. Puedes cambiar de plan en cualquier momento y solo pagas por lo que usas. Aceptamos tarjetas de crédito y transferencias bancarias.
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta-section py-5 bg-primary text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="h1 fw-bold mb-4" data-es="Convierte el caos en control" data-en="Turn chaos into control">
+                        Convierte el caos en control
+                    </h2>
+                    <p class="lead mb-4" data-es="Prueba gratis la Bitácora Digital y simplifica la gestión de tu parque tecnológico." data-en="Try the Digital Logbook for free and simplify the management of your technology park.">
+                        Prueba gratis la Bitácora Digital y simplifica la gestión de tu parque tecnológico.
+                    </p>
+                    <button class="btn btn-light btn-lg px-5" data-es="Probar ahora sin compromiso" data-en="Try now without commitment">
+                        Probar ahora sin compromiso
+                    </button>
+                    
+                    <div class="mt-4">
+                        <small class="text-light" data-es="Demo gratis solo para los primeros 50 registros este mes" data-en="Free demo only for the first 50 registrations this month">
+                            Demo gratis solo para los primeros 50 registros este mes
+                        </small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto" class="footer py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <img src="ChatGPTImage1oct2025,19_10_56.png" alt="Zynox MaintSys" height="40" class="mb-3">
+                    <p data-es="La solución más completa para el mantenimiento de equipos de cómputo." data-en="The most complete solution for computer equipment maintenance.">
+                        La solución más completa para el mantenimiento de equipos de cómputo.
+                    </p>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3" data-es="Producto" data-en="Product">Producto</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#caracteristicas" class="text-light text-decoration-none" data-es="Características" data-en="Features">Características</a></li>
+                        <li><a href="#precios" class="text-light text-decoration-none" data-es="Precios" data-en="Pricing">Precios</a></li>
+                        <li><a href="#" class="text-light text-decoration-none" data-es="Demo" data-en="Demo">Demo</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3" data-es="Soporte" data-en="Support">Soporte</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#faq" class="text-light text-decoration-none" data-es="FAQ" data-en="FAQ">FAQ</a></li>
+                        <li><a href="#" class="text-light text-decoration-none" data-es="Documentación" data-en="Documentation">Documentación</a></li>
+                        <li><a href="#" class="text-light text-decoration-none" data-es="Contacto" data-en="Contact">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3" data-es="Empresa" data-en="Company">Empresa</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-light text-decoration-none" data-es="Sobre nosotros" data-en="About us">Sobre nosotros</a></li>
+                        <li><a href="#" class="text-light text-decoration-none" data-es="Blog" data-en="Blog">Blog</a></li>
+                        <li><a href="#" class="text-light text-decoration-none" data-es="Carreras" data-en="Careers">Carreras</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3" data-es="Legal" data-en="Legal">Legal</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-light text-decoration-none" data-es="Privacidad" data-en="Privacy">Privacidad</a></li>
+                        <li><a href="#" class="text-light text-decoration-none" data-es="Términos" data-en="Terms">Términos</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0" data-es="© 2024 Zynox MaintSys. Todos los derechos reservados." data-en="© 2024 Zynox MaintSys. All rights reserved.">
+                        © 2024 Zynox MaintSys. Todos los derechos reservados.
+                    </p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="social-links">
+                        <a href="#" class="text-light me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="text-light"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
